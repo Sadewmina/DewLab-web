@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { ArrowDown, ArrowRight, ArrowUpRight, Asterisk, Check, Menu, X } from 'lucide-react';
 import './styles.css';
 
-const logoPath = '/logos/dewlab-red-white.webp';
+const logoPath = `${import.meta.env.BASE_URL}logos/dewlab-red-white.webp`;
 function Logo({ className = '' }) {
   return <img className={`logo ${className}`} src={logoPath} alt="DewLab" />;
 }
